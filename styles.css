@@ -1,0 +1,71 @@
+
+
+
+#flashcard {
+    border: 2px solid black;
+    /* trying to make the difference between the flashcard and the background */ 
+    width: 500px;
+    height: 400px;
+    /* giving it the box */
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 60px;
+    /* centering it boi */
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    /* trying to center the insides */
+    padding-top: 0;
+    /* removing top padding so that the flash card name thing can rest atop*/
+}
+
+/* trying to get a feel of why its not centering */
+.box {
+    background-color: brown;
+    color: yellow;
+}
+
+h2 {
+}
+
+.insidebox {
+    display: flex;
+    margin-top:70px;
+    text-align: center;
+    align-items: center;
+    
+}
+
+#answerQ {
+    width: 50px;
+    height: 30px;
+}
+
+.modeButtons {
+    height: 50px;
+    margin: 0px 30px;
+}
+
+#topPart {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#answerCSS:not(:active) {
+    color: white;
+}
+
+#answerCSS:active {
+    color: black;
+    background-color: black;
+}
+
+#answerCSS:hover {
+    color: yellow;
+}
+
+#prompter {
+    font-size: 20px;
+}

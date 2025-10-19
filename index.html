@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thingie</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div id="topPart">
+        <!-- which mode? buttons -->
+        <button id="symbolsMode" class="modeButtons">symbol</button>
+        <button id="namesMode" class="modeButtons">name</button>
+        <button id="combo" class="modeButtons">combo</button>
+    </div>
+    <!-- the actual flash card-->
+    <div id="flashcard">
+        <!-- created the class insidebox so i don't have to text align everything indiviually -->
+        <!-- where the question would be -->
+        <h2 class="insidebox" id="titleName">
+            Question: What's the element name:
+        </h2>
+        <!-- the question and answer box -->
+        <div class="insidebox" class="box" id="questionbox">
+            <p id="prompter">"Symbol"</p>
+        </div>
+        
+        <div class="insidebox" class="box" id="answerbox">
+            <!-- The answer box -->
+            <input type="text" name="answer" id="answerTextBox" placeholder="answer?">
+            <button type="submit" id="answerQ">Enter</button>
+        </div>
+        
+    </div>
+    <p id="justTheAnswer">
+        blah
+    </p>
+    <p>
+        score:
+    </p>
+    <p id="counter">
+        0
+    </p>
+    <input type = "text" readonly value="answer" id="answerCSS">
+    <button id="checker">
+        console checker
+    </button>
+    <script src="script.js" defer></script> 
+</body>
+</html>
